@@ -3,44 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DHRUV — Search smarter. Learn faster.</title>
-<meta name="description" content="DHRUV is a technology platform bringing search, AI and learning together.">
+<title>DHRUV AI — Intelligence for Everyone</title>
+<meta name="description" content="DHRUV AI builds simple, useful artificial intelligence tools for learning, work and everyday life.">
+<meta name="theme-color" content="#050816">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:#07111f;color:#eef5ff;line-height:1.5}
-a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 24px}
-header{position:sticky;top:0;z-index:5;background:rgba(7,17,31,.78);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}
-nav{height:72px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:25px;font-weight:900;letter-spacing:.16em}.links{display:flex;gap:26px;color:#aebbd0;font-size:14px}.links a:hover{color:#fff}
-.hero{text-align:center;padding:105px 0 80px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,#2563eb33,transparent 65%);top:-250px;left:50%;transform:translateX(-50%);pointer-events:none}
-.badge{display:inline-block;border:1px solid #ffffff1c;background:#ffffff08;border-radius:999px;padding:7px 14px;color:#bcd0ed;font-size:13px;margin-bottom:22px}.hero h1{font-size:clamp(44px,7vw,78px);line-height:1.02;margin:0 auto 20px;max-width:850px;letter-spacing:-.05em}.hero h1 span{background:linear-gradient(90deg,#fff,#78a9ff);-webkit-background-clip:text;color:transparent}.hero p{max-width:680px;margin:0 auto 32px;color:#9eacc1;font-size:18px}
-.search{max-width:760px;margin:auto;display:flex;gap:10px;padding:9px;background:#ffffff0b;border:1px solid #ffffff18;border-radius:18px;box-shadow:0 20px 70px #0005}.search input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:#fff;padding:15px;font-size:16px}.btn{border:0;border-radius:12px;padding:13px 18px;font-weight:700;cursor:pointer}.primary{background:#fff;color:#07111f}.secondary{background:#17283f;color:#dce9ff;border:1px solid #ffffff14}
-.actions{display:flex;justify-content:center;gap:12px;margin-top:16px}.section{padding:70px 0}.section h2{text-align:center;font-size:34px;margin:0 0 10px}.sub{text-align:center;color:#94a3b8;margin:0 auto 38px;max-width:650px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:27px;border:1px solid #ffffff12;background:linear-gradient(145deg,#ffffff0b,#ffffff04);border-radius:20px}.icon{font-size:28px}.card h3{margin:15px 0 8px;font-size:21px}.card p{color:#9eacc1;margin:0}.vision{border:1px solid #ffffff12;background:#ffffff06;border-radius:26px;padding:42px;text-align:center}.vision p{color:#aab8cb;max-width:760px;margin:12px auto 0;font-size:17px}footer{border-top:1px solid #ffffff12;padding:28px 0;color:#78879c;font-size:13px;display:flex;justify-content:space-between}
-@media(max-width:720px){.links{display:none}.hero{padding-top:75px}.search{flex-direction:column}.grid{grid-template-columns:1fr}.vision{padding:28px}.actions{flex-direction:column}.actions .btn{width:100%}footer{flex-direction:column;gap:8px}}
+:root{--bg:#050816;--panel:#0b1022;--text:#f5f7ff;--muted:#9aa5bd;--line:#ffffff14;--accent:#6ea8ff;--accent2:#9b7cff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 50% -10%,#172b55 0,#050816 38%);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:0 24px}
+header{position:sticky;top:0;z-index:20;background:#050816cc;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}nav{height:72px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:25px;font-weight:900;letter-spacing:.18em}.logo span{font-size:12px;letter-spacing:.08em;color:#93b9ff;margin-left:8px}.links{display:flex;gap:28px;color:#aab4c9;font-size:14px}.links a:hover{color:white}
+.hero{min-height:680px;display:flex;align-items:center;text-align:center;position:relative;overflow:hidden}.orb{position:absolute;width:680px;height:680px;left:50%;top:-320px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,#3975ff35,transparent 68%);filter:blur(4px);pointer-events:none}.hero .wrap{width:100%;position:relative}.badge{display:inline-flex;padding:7px 14px;border:1px solid #ffffff20;background:#ffffff08;border-radius:999px;color:#b9c9e8;font-size:13px}.hero h1{font-size:clamp(48px,8vw,88px);line-height:.98;letter-spacing:-.065em;max-width:920px;margin:22px auto}.gradient{background:linear-gradient(100deg,#fff,#9bbcff 45%,#b69cff);-webkit-background-clip:text;color:transparent}.hero p{max-width:720px;margin:0 auto 30px;color:var(--muted);font-size:19px}.buttons{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn{display:inline-block;border:1px solid var(--line);padding:13px 20px;border-radius:13px;font-weight:750;cursor:pointer}.primary{background:white;color:#070a15}.ghost{background:#ffffff08;color:#e8edfa}.btn:hover{transform:translateY(-1px)}
+.section{padding:92px 0}.eyebrow{text-align:center;color:#7faeff;text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:800}.section h2{text-align:center;font-size:40px;letter-spacing:-.035em;margin:8px 0 12px}.sub{text-align:center;color:var(--muted);max-width:690px;margin:0 auto 42px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:28px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#ffffff0b,#ffffff03);transition:.2s}.card:hover{transform:translateY(-4px);border-color:#ffffff2a}.icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:#ffffff0b;font-size:22px}.card h3{font-size:21px;margin:17px 0 7px}.card p{margin:0;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:22px;overflow:hidden}.stat{padding:28px;text-align:center;background:#ffffff05}.stat+ .stat{border-left:1px solid var(--line)}.stat b{display:block;font-size:30px}.stat span{color:var(--muted);font-size:13px}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}.box{padding:36px;border:1px solid var(--line);border-radius:24px;background:#ffffff06}.box h3{font-size:26px;margin-top:0}.box p{color:var(--muted)}.quote{font-size:25px;line-height:1.3;color:#dfe7f7}
+.cta{text-align:center;padding:65px 25px;border:1px solid var(--line);border-radius:28px;background:radial-gradient(circle at center,#24458b44,transparent 65%),#ffffff05}.cta h2{margin-top:0}.cta p{color:var(--muted);max-width:650px;margin:0 auto 25px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#7f8aa1;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px}
+@media(max-width:760px){.links{display:none}.hero{min-height:610px}.grid,.story,.stats{grid-template-columns:1fr}.stat+.stat{border-left:0;border-top:1px solid var(--line)}.hero h1{font-size:50px}.section{padding:65px 0}.foot{flex-direction:column}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><nav><div class="logo">DHRUV</div><div class="links"><a href="#products">Products</a><a href="#vision">Vision</a><a href="#about">About</a></div></nav></div></header>
+<header><div class="wrap"><nav><a class="logo" href="#">DHRUV<span>AI</span></a><div class="links"><a href="#products">Products</a><a href="#mission">Mission</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav></div></header>
+
 <main>
-<section class="hero"><div class="wrap">
-<div class="badge">A new technology platform</div>
-<h1>Search smarter.<br><span>Learn faster.</span></h1>
-<p>DHRUV brings search, AI and learning together in one simple experience — built to help people discover, understand and create.</p>
-<div class="search"><input id="q" placeholder="Search the web..." aria-label="Search"><button class="btn primary" onclick="searchWeb()">Search</button></div>
-<div class="actions"><button class="btn secondary" onclick="ask()">Ask DHRUV AI</button><a class="btn secondary" href="#products">Explore DHRUV</a></div>
+<section class="hero"><div class="orb"></div><div class="wrap">
+<div class="badge">DHRUV AI • Building the future</div>
+<h1>Intelligence that makes life <span class="gradient">simpler.</span></h1>
+<p>DHRUV AI is building accessible technology for learning, creating, searching and solving problems — designed for everyone.</p>
+<div class="buttons"><a class="btn primary" href="#products">Explore DHRUV AI</a><a class="btn ghost" href="#mission">Our vision ↓</a></div>
 </div></section>
+
 <section class="section" id="products"><div class="wrap">
-<h2>The DHRUV ecosystem</h2><p class="sub">Start with the core products and grow into a complete technology ecosystem.</p>
+<div class="eyebrow">Our products</div><h2>One company. Many possibilities.</h2><p class="sub">DHRUV is starting with practical AI experiences and can grow into a complete technology ecosystem.</p>
 <div class="grid">
-<div class="card"><div class="icon">⌕</div><h3>DHRUV Search</h3><p>Find information quickly with a clean, focused search experience.</p></div>
-<div class="card"><div class="icon">✦</div><h3>DHRUV AI</h3><p>An AI assistant designed to explain ideas clearly and help you create.</p></div>
-<div class="card"><div class="icon">◈</div><h3>DHRUV Learn</h3><p>Turn difficult concepts into simple explanations, examples and practice.</p></div>
+<article class="card"><div class="icon">✦</div><h3>DHRUV AI</h3><p>An intelligent assistant for questions, ideas, writing and everyday problem solving.</p></article>
+<article class="card"><div class="icon">◎</div><h3>DHRUV Learn</h3><p>An AI teacher that explains difficult concepts in simple language with examples and practice.</p></article>
+<article class="card"><div class="icon">⌕</div><h3>DHRUV Search</h3><p>A focused search experience designed to help people discover useful information faster.</p></article>
 </div></div></section>
-<section class="section" id="vision"><div class="wrap"><div class="vision"><h2>Our vision</h2><p>Build useful technology that feels simple, fast and accessible — while giving people better ways to search, learn and solve problems.</p></div></div></section>
-<section class="section" id="about"><div class="wrap"><h2>Welcome to DHRUV</h2><p class="sub">This is the first public version of the DHRUV platform. More products and real AI services can be added as the company grows.</p></div></section>
+
+<section class="section" id="mission"><div class="wrap">
+<div class="eyebrow">The mission</div><h2>AI should be useful to everyone.</h2><p class="sub">We believe powerful technology should feel simple, understandable and accessible — not complicated or intimidating.</p>
+<div class="stats"><div class="stat"><b>AI</b><span>Built around useful intelligence</span></div><div class="stat"><b>Learn</b><span>Make knowledge easier to understand</span></div><div class="stat"><b>Build</b><span>Create technology for the future</span></div></div>
+</div></section>
+
+<section class="section" id="about"><div class="wrap"><div class="story">
+<div class="box"><div class="eyebrow" style="text-align:left">About DHRUV</div><h3>A young technology company with a big vision.</h3><p>DHRUV is an independent technology project focused on creating AI-powered products that can help people learn, create and work more effectively.</p><p>Today is the beginning. The platform can evolve as new products, models and services are built.</p></div>
+<div class="box"><p class="quote">“Build technology that is powerful on the inside and simple on the outside.”</p><p>— DHRUV AI vision</p></div>
+</div></div></section>
+
+<section class="section" id="contact"><div class="wrap"><div class="cta">
+<div class="eyebrow">Get started</div><h2>Welcome to DHRUV AI.</h2><p>Have an idea, want to collaborate, or want to follow the journey? Connect with the DHRUV team.</p>
+<div class="buttons"><a class="btn primary" href="mailto:dhruvai@example.com">Contact DHRUV</a><a class="btn ghost" href="https://github.com/sharma7892222-a11y/DHRUV" target="_blank" rel="noopener">View on GitHub</a></div>
+</div></div></section>
 </main>
-<footer><div class="wrap" style="width:100%;display:flex;justify-content:space-between"><span>© 2026 DHRUV</span><span>Search • AI • Learn</span></div></footer>
-<script>
-function searchWeb(){const q=document.getElementById('q').value.trim();if(q)window.open('https://www.google.com/search?q='+encodeURIComponent(q),'_blank')}
-function ask(){const q=document.getElementById('q').value.trim();alert(q?'DHRUV AI prototype: “'+q+'”\n\nThe AI service will be connected in a future version.':'Type a question in the search box first.')}
-</script>
+
+<footer><div class="wrap foot"><span>© 2026 DHRUV AI. All rights reserved.</span><span>AI • Learning • Technology</span></div></footer>
 </body>
 </html>
