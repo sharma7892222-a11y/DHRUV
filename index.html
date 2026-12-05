@@ -45,7 +45,42 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;bac
 .ad-slot:before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:#6ea8ff08;filter:blur(25px)}
 .ad-slot strong{position:relative;z-index:1}
 .trust{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:28px;color:#7f8aa1;font-size:12px}.trust span{padding:7px 11px;border:1px solid #ffffff12;border-radius:999px;background:#ffffff04}
-</style></head>
+</style>
+<style>
+/* DHRUV 2026 premium visual refresh */
+:root{--accent:#7c8cff;--accent2:#45e6ff;--pink:#c084fc}
+body{background:#03040b;min-height:100vh}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;background:radial-gradient(circle at 15% 15%,#5b6cff18,transparent 28%),radial-gradient(circle at 85% 30%,#45e6ff10,transparent 24%),radial-gradient(circle at 50% 100%,#c084fc0d,transparent 35%)}
+header{background:#03040bcc;border-bottom:1px solid #ffffff10}
+nav{height:76px}.logo{font-size:27px;text-shadow:0 0 25px #7c8cff66}
+.links a{transition:.2s}.links a:hover{color:#fff;text-shadow:0 0 18px #7c8cff99}
+.hero{min-height:790px}
+.hero .wrap{padding-top:35px}
+.hero h1{font-weight:950;text-wrap:balance}
+.hero p{font-size:20px;color:#aeb9d0}
+.badge{background:#ffffff07;border-color:#ffffff18;box-shadow:0 0 35px #7c8cff12,inset 0 1px #ffffff12}
+.btn{border-radius:12px;padding:14px 23px}.primary{background:linear-gradient(135deg,#fff,#dce6ff);box-shadow:0 12px 40px #6f86ff20}.ghost{background:#ffffff06}
+.btn:hover{transform:translateY(-4px) scale(1.015)}
+.grid{gap:20px}.card{background:linear-gradient(145deg,#ffffff0a,#ffffff03);border-color:#ffffff12;box-shadow:0 18px 70px #0005}
+.card:hover{border-color:#7c8cff55;box-shadow:0 20px 80px #4255ff18;transform:translateY(-8px)}
+.card .icon{background:linear-gradient(145deg,#7c8cff18,#45e6ff08);border-color:#ffffff18}
+.card h3{letter-spacing:-.025em}.tag{font-weight:800}
+.pricing{gap:20px}.price{background:linear-gradient(145deg,#ffffff0b,#ffffff03);border-color:#ffffff12}
+.price:hover{transform:translateY(-6px);border-color:#ffffff30;box-shadow:0 20px 70px #0006}
+.price.featured{background:linear-gradient(145deg,#7c8cff12,#ffffff05);border-color:#7c8cff55;box-shadow:0 20px 90px #5267ff18}
+.popular{background:linear-gradient(135deg,#b9c8ff,#8cecff);box-shadow:0 5px 20px #65e7ff25}
+.section h2{font-weight:900}
+.sub{color:#8f9bb4}
+.stats{background:linear-gradient(145deg,#ffffff07,#ffffff02);box-shadow:0 20px 70px #0004}
+.stat b{background:linear-gradient(100deg,#fff,#9cb5ff,#65e7ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.box{background:linear-gradient(145deg,#ffffff09,#ffffff03)}
+.ad-slot{background:linear-gradient(90deg,#ffffff02,#7c8cff05,#ffffff02);border-color:#ffffff18}
+.cta{background:radial-gradient(circle at 50% 0,#5267ff28,transparent 58%),linear-gradient(145deg,#ffffff08,#ffffff03);box-shadow:0 25px 100px #0005}
+footer{background:#02030a}
+@media(max-width:760px){.hero{min-height:700px}.hero .wrap{padding-top:10px}.trust{gap:7px}.trust span{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
 <body>
 <header><div class="wrap"><nav><a class="logo" href="#">DHRUV<span>AI</span></a><div class="links"><a href="#products">Products</a><a href="#pricing">Pricing</a><a href="#mission">Mission</a></div></nav></div></header>
 <main>
@@ -97,4 +132,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelect
 function doSearch(){const q=document.getElementById('searchInput').value.trim();if(!q)return;document.getElementById('searchStatus').textContent='Opening results for “'+q+'”…';window.open('https://www.google.com/search?q='+encodeURIComponent(q),'_blank','noopener')}
 function sendContact(){const n=document.getElementById('contactName').value.trim();const m=document.getElementById('contactMessage').value.trim();if(!m){showToast('Please write a message first.');return}const body=encodeURIComponent('Name: '+(n||'Not provided')+'\n\n'+m);window.location.href='mailto:dhruv8002650992@gmail.com?subject=DHRUV%20AI%20Contact&body='+body}
 function showToast(t){const x=document.getElementById('toast');x.textContent=t;x.classList.add('show');clearTimeout(window._toast);window._toast=setTimeout(()=>x.classList.remove('show'),3200)}
-</script></body></html>
+</script>
+<script>
+document.querySelectorAll('.card[role="button"]').forEach(el=>el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click()}}));
+</script>
+</body></html>
