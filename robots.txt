@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sharma7892222-a11y.github.io/DHRUV/sitemap.xml
