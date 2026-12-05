@@ -32,13 +32,26 @@ button,input,textarea{font:inherit}
 .card,.price{cursor:pointer}.card:focus{outline:2px solid #7ca9ff55}
 @media(max-width:600px){.app-panel{padding:8px}.app-window{max-height:96vh;border-radius:20px}.chat{min-height:300px}.msg{max-width:90%}}
 </style>
-</head>
+<style>
+/* DHRUV visual upgrade */
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(120deg,transparent 0 45%,#6ea8ff08 50%,transparent 55%),radial-gradient(circle at 10% 70%,#9d7cff10,transparent 25%)}
+.hero{min-height:760px}.hero:after{content:"";position:absolute;width:340px;height:340px;border:1px solid #ffffff12;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-45%);box-shadow:0 0 100px #6ea8ff12,inset 0 0 80px #9d7cff08;pointer-events:none}
+.hero h1{text-shadow:0 0 45px #7aa9ff18}.badge{box-shadow:0 0 30px #65e7ff0c}
+.btn.primary{box-shadow:0 8px 30px #fff1}.btn.primary:hover{box-shadow:0 12px 40px #fff2}
+.card,.price,.box{backdrop-filter:blur(14px);box-shadow:0 12px 50px #0002}
+.card:before,.price:before{content:"";position:absolute;inset:-1px;background:linear-gradient(120deg,#ffffff10,transparent 35%,#ffffff08);pointer-events:none;border-radius:inherit}
+.icon{box-shadow:0 0 25px #6ea8ff12}
+.ad-slot{min-height:96px;display:grid;place-items:center;position:relative;overflow:hidden}
+.ad-slot:before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:#6ea8ff08;filter:blur(25px)}
+.ad-slot strong{position:relative;z-index:1}
+.trust{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:28px;color:#7f8aa1;font-size:12px}.trust span{padding:7px 11px;border:1px solid #ffffff12;border-radius:999px;background:#ffffff04}
+</style></head>
 <body>
 <header><div class="wrap"><nav><a class="logo" href="#">DHRUV<span>AI</span></a><div class="links"><a href="#products">Products</a><a href="#pricing">Pricing</a><a href="#mission">Mission</a><a href="#contact">Contact</a></div></nav></div></header>
 <main>
-<section class="hero"><div class="orb"></div><div class="wrap"><div class="badge"><span class="dot"></span>DHRUV AI • Building the future</div><h1>Intelligence that makes life <span class="gradient">simpler.</span></h1><p>Powerful AI experiences for learning, creating, searching and solving problems — designed to feel simple from the first click.</p><div class="buttons"><a class="btn primary" href="#products">Explore DHRUV AI →</a><a class="btn ghost" href="#pricing">See DHRUV Pro</a></div></div></section>
+<section class="hero"><div class="orb"></div><div class="wrap"><div class="badge"><span class="dot"></span>DHRUV AI • Building the future</div><h1>Intelligence that makes life <span class="gradient">simpler.</span></h1><p>Powerful AI experiences for learning, creating, searching and solving problems — designed to feel simple from the first click.</p><div class="buttons"><a class="btn primary" href="#products">Explore DHRUV AI →</a><a class="btn ghost" href="#pricing">See DHRUV Pro</a></div><div class="trust"><span>⚡ Fast</span><span>🔒 Privacy-minded</span><span>🎓 Built for learning</span><span>🌐 Free to explore</span></div></div></section>
 
-<div class="wrap"><div class="ad-slot">Advertisement<span>Ad space • DHRUV AI</span></div></div>
+<div class="wrap"><div class="ad-slot"><strong>ADVERTISEMENT</strong><span>Google AdSense slot — ready for activation</span></div></div>
 <section class="section" id="products"><div class="wrap"><div class="eyebrow">Our ecosystem</div><h2>Technology with a purpose.</h2><p class="sub">Practical AI products that turn complicated tasks into simple experiences.</p><div class="grid">
 <article class="card" onclick="openAI()" role="button" tabindex="0"><div class="icon">✦</div><h3>DHRUV AI</h3><p>An interactive assistant for questions, ideas, writing and everyday problem solving.</p><span class="tag">Open AI assistant →</span></article>
 <article class="card" onclick="openLearn()" role="button" tabindex="0"><div class="icon">◎</div><h3>DHRUV Learn</h3><p>An interactive teacher that explains difficult concepts in simple language with examples and practice.</p><span class="tag">Start learning →</span></article>
@@ -51,12 +64,12 @@ button,input,textarea{font:inherit}
 <div class="price"><h3>Business</h3><div class="amount">Custom</div><p>For teams that want DHRUV-powered tools.</p><ul><li>Team features</li><li>Custom workflows</li><li>Priority support</li></ul><button class="btn ghost" onclick="openContact()">Talk to us</button></div>
 </div><p class="sub" style="margin-top:20px;font-size:12px">Pricing shown is a planned offering; payment and Pro access will be added when the service is ready.</p></div></section>
 
-<div class="wrap"><div class="ad-slot">Advertisement<span>Sponsored space • DHRUV AI</span></div></div>
+<div class="wrap"><div class="ad-slot"><strong>ADVERTISEMENT</strong><span>Sponsored content space — AdSense ready</span></div></div>
 <section class="section" id="mission"><div class="wrap"><div class="eyebrow">The mission</div><h2>AI should be useful to everyone.</h2><p class="sub">Powerful technology should feel simple, understandable and accessible — not complicated or intimidating.</p><div class="stats"><div class="stat"><b>AI</b><span>Useful intelligence</span></div><div class="stat"><b>Learn</b><span>Knowledge made simpler</span></div><div class="stat"><b>Build</b><span>Technology for tomorrow</span></div></div></div></section>
 
 <section class="section" id="about"><div class="wrap"><div class="story"><div class="box"><div class="eyebrow" style="text-align:left">About DHRUV</div><h3>A young technology project with a big vision.</h3><p>DHRUV is focused on creating AI-powered products that help people learn, create and work more effectively.</p></div><div class="box"><p class="quote">“Build technology that is powerful on the inside and simple on the outside.”</p><p>— DHRUV AI vision</p></div></div></div></section>
 
-<div class="wrap"><div class="ad-slot">Advertisement<span>Ad space • DHRUV AI</span></div></div>
+<div class="wrap"><div class="ad-slot"><strong>ADVERTISEMENT</strong><span>Google AdSense slot — ready for activation</span></div></div>
 <section class="section" id="contact"><div class="wrap"><div class="cta"><div class="eyebrow">Start the journey</div><h2>Welcome to DHRUV AI.</h2><p>Want to collaborate, ask a question, or work with DHRUV? Send us a message and we will get back to you.</p><div class="buttons"><a class="btn primary" href="mailto:dhruv8002650992@gmail.com?subject=DHRUV%20AI%20Contact">Contact DHRUV</a><a class="btn ghost" href="https://github.com/sharma7892222-a11y/DHRUV" target="_blank" rel="noopener">View on GitHub ↗</a></div></div></div></section>
 </main>
 <footer><div class="wrap foot"><span>© 2026 DHRUV AI. All rights reserved.</span><span>AI • Learning • Technology</span></div></footer>
