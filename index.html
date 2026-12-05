@@ -18,6 +18,19 @@ header{position:sticky;top:0;z-index:30;background:#050816d9;backdrop-filter:blu
 .cta{text-align:center;padding:70px 25px;border:1px solid #ffffff1c;border-radius:30px;background:radial-gradient(circle at 50% 0,#3967c944,transparent 55%),#ffffff06}.cta p{color:var(--muted);max-width:650px;margin:0 auto 26px}
 footer{border-top:1px solid var(--line);padding:30px 0;color:#7f8aa1;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px}
 @keyframes pulse{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.06)}}@media(max-width:760px){.links{display:none}.hero{min-height:640px}.hero h1{font-size:52px}.hero p{font-size:17px}.grid,.pricing,.story,.stats{grid-template-columns:1fr}.stat+.stat{border-left:0;border-top:1px solid var(--line)}.section{padding:65px 0}.foot{flex-direction:column}}
+/* --- DHRUV APP --- */
+button,input,textarea{font:inherit}
+.app-panel{display:none;position:fixed;inset:0;z-index:100;background:#030611ef;backdrop-filter:blur(18px);padding:20px}
+.app-panel.open{display:grid;place-items:center}
+.app-window{width:min(920px,100%);max-height:90vh;display:flex;flex-direction:column;background:#0a1022;border:1px solid #ffffff20;border-radius:26px;box-shadow:0 30px 100px #0008;overflow:hidden}
+.app-head{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}
+.app-head strong{font-size:18px}.close{border:0;background:#ffffff0d;color:#fff;border-radius:10px;width:38px;height:38px;cursor:pointer;font-size:20px}
+.chat{padding:20px;overflow:auto;min-height:360px;max-height:55vh}.msg{max-width:78%;padding:13px 16px;border-radius:17px;margin:10px 0;white-space:pre-wrap}.bot{background:#ffffff0a;border:1px solid #ffffff12}.user{margin-left:auto;background:#fff;color:#070a15}
+.chatbar{display:flex;gap:10px;padding:15px;border-top:1px solid var(--line)}.chatbar input{flex:1;min-width:0;background:#050816;border:1px solid #ffffff18;color:#fff;padding:13px 15px;border-radius:13px;outline:none}.chatbar button{border:0;border-radius:13px;padding:0 18px;font-weight:800;cursor:pointer;background:#fff;color:#050816}
+.tool-window{padding:24px}.tool-window input,.tool-window textarea{width:100%;background:#050816;border:1px solid #ffffff18;color:#fff;padding:13px;border-radius:12px;margin:7px 0 14px;outline:none}.tool-actions{display:flex;gap:10px;flex-wrap:wrap}.status{font-size:13px;color:#9ba7c0;margin-top:12px}
+.toast{position:fixed;right:20px;bottom:20px;z-index:200;background:#fff;color:#050816;padding:13px 17px;border-radius:12px;font-weight:800;box-shadow:0 12px 40px #0007;transform:translateY(120px);transition:.3s}.toast.show{transform:translateY(0)}
+.card,.price{cursor:pointer}.card:focus{outline:2px solid #7ca9ff55}
+@media(max-width:600px){.app-panel{padding:8px}.app-window{max-height:96vh;border-radius:20px}.chat{min-height:300px}.msg{max-width:90%}}
 </style>
 </head>
 <body>
@@ -27,15 +40,15 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:#7f8aa1;font-size:1
 
 <div class="wrap"><div class="ad-slot">Advertisement<span>Ad space • DHRUV AI</span></div></div>
 <section class="section" id="products"><div class="wrap"><div class="eyebrow">Our ecosystem</div><h2>Technology with a purpose.</h2><p class="sub">Practical AI products that turn complicated tasks into simple experiences.</p><div class="grid">
-<article class="card"><div class="icon">✦</div><h3>DHRUV AI</h3><p>An intelligent assistant for questions, ideas, writing and everyday problem solving.</p><span class="tag">AI assistant →</span></article>
-<article class="card"><div class="icon">◎</div><h3>DHRUV Learn</h3><p>An AI teacher that explains difficult concepts in simple language with examples and practice.</p><span class="tag">Learn smarter →</span></article>
-<article class="card"><div class="icon">⌕</div><h3>DHRUV Search</h3><p>A focused search experience designed to help people discover useful information faster.</p><span class="tag">Find faster →</span></article>
+<article class="card" onclick="openAI()" role="button" tabindex="0"><div class="icon">✦</div><h3>DHRUV AI</h3><p>An interactive assistant for questions, ideas, writing and everyday problem solving.</p><span class="tag">Open AI assistant →</span></article>
+<article class="card" onclick="openLearn()" role="button" tabindex="0"><div class="icon">◎</div><h3>DHRUV Learn</h3><p>An interactive teacher that explains difficult concepts in simple language with examples and practice.</p><span class="tag">Start learning →</span></article>
+<article class="card" onclick="openSearch()" role="button" tabindex="0"><div class="icon">⌕</div><h3>DHRUV Search</h3><p>A focused search experience designed to help people discover useful information faster.</p><span class="tag">Search the web →</span></article>
 </div></div></section>
 
 <section class="section" id="pricing"><div class="wrap"><div class="eyebrow">DHRUV Pro</div><h2>Choose your level.</h2><p class="sub">Start free. Upgrade when DHRUV becomes part of your daily workflow.</p><div class="pricing">
-<div class="price"><h3>Free</h3><div class="amount">₹0 <small>/ month</small></div><p>For exploring DHRUV and getting started.</p><ul><li>Basic AI access</li><li>Basic learning help</li><li>Everyday questions</li></ul><a class="btn ghost" href="#contact">Start free</a></div>
-<div class="price featured"><span class="popular">POPULAR</span><h3>Pro</h3><div class="amount">₹99 <small>/ month</small></div><p>For students, creators and regular users.</p><ul><li>Higher AI usage</li><li>Advanced learning tools</li><li>PDF/file explanations</li><li>Personalized study help</li></ul><a class="btn primary" href="#contact">Join Pro</a></div>
-<div class="price"><h3>Business</h3><div class="amount">Custom</div><p>For teams that want DHRUV-powered tools.</p><ul><li>Team features</li><li>Custom workflows</li><li>Priority support</li></ul><a class="btn ghost" href="#contact">Talk to us</a></div>
+<div class="price"><h3>Free</h3><div class="amount">₹0 <small>/ month</small></div><p>For exploring DHRUV and getting started.</p><ul><li>Basic AI access</li><li>Basic learning help</li><li>Everyday questions</li></ul><button class="btn ghost" onclick="showToast('DHRUV Free selected — you can start using the tools above.')">Start free</button></div>
+<div class="price featured"><span class="popular">POPULAR</span><h3>Pro</h3><div class="amount">₹99 <small>/ month</small></div><p>For students, creators and regular users.</p><ul><li>Higher AI usage</li><li>Advanced learning tools</li><li>PDF/file explanations</li><li>Personalized study help</li></ul><button class="btn primary" onclick="showToast('DHRUV Pro is coming soon. No payment has been taken.')">Join Pro</button></div>
+<div class="price"><h3>Business</h3><div class="amount">Custom</div><p>For teams that want DHRUV-powered tools.</p><ul><li>Team features</li><li>Custom workflows</li><li>Priority support</li></ul><button class="btn ghost" onclick="openContact()">Talk to us</button></div>
 </div><p class="sub" style="margin-top:20px;font-size:12px">Pricing shown is a planned offering; payment and Pro access will be added when the service is ready.</p></div></section>
 
 <div class="wrap"><div class="ad-slot">Advertisement<span>Sponsored space • DHRUV AI</span></div></div>
@@ -47,4 +60,30 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:#7f8aa1;font-size:1
 <section class="section" id="contact"><div class="wrap"><div class="cta"><div class="eyebrow">Start the journey</div><h2>Welcome to DHRUV AI.</h2><p>Want to collaborate, ask a question, or work with DHRUV? Send us a message and we will get back to you.</p><div class="buttons"><a class="btn primary" href="mailto:dhruv8002650992@gmail.com?subject=DHRUV%20AI%20Contact">Contact DHRUV</a><a class="btn ghost" href="https://github.com/sharma7892222-a11y/DHRUV" target="_blank" rel="noopener">View on GitHub ↗</a></div></div></div></section>
 </main>
 <footer><div class="wrap foot"><span>© 2026 DHRUV AI. All rights reserved.</span><span>AI • Learning • Technology</span></div></footer>
-</body></html>
+
+<div id="aiPanel" class="app-panel" onclick="if(event.target===this)closePanel('aiPanel')">
+<div class="app-window"><div class="app-head"><strong>✦ DHRUV AI</strong><button class="close" onclick="closePanel('aiPanel')">×</button></div>
+<div id="chat" class="chat"><div class="msg bot">Hi! I'm DHRUV AI. Ask me a question, ask for an explanation, or tell me what you want to create.</div></div>
+<div class="chatbar"><input id="chatInput" placeholder="Ask DHRUV anything..." autocomplete="off"><button onclick="sendChat()">Send</button></div></div></div>
+<div id="searchPanel" class="app-panel" onclick="if(event.target===this)closePanel('searchPanel')">
+<div class="app-window"><div class="app-head"><strong>⌕ DHRUV Search</strong><button class="close" onclick="closePanel('searchPanel')">×</button></div>
+<div class="tool-window"><h2>Search the web</h2><p class="sub" style="margin:0 0 18px">Enter a topic and DHRUV will open web results.</p><input id="searchInput" placeholder="e.g. JEE physics, AI news, JavaScript"><div class="tool-actions"><button class="btn primary" onclick="doSearch()">Search →</button><button class="btn ghost" onclick="closePanel('searchPanel')">Cancel</button></div><div id="searchStatus" class="status"></div></div></div></div>
+<div id="contactPanel" class="app-panel" onclick="if(event.target===this)closePanel('contactPanel')">
+<div class="app-window"><div class="app-head"><strong>✉ Contact DHRUV</strong><button class="close" onclick="closePanel('contactPanel')">×</button></div>
+<div class="tool-window"><label>Your name</label><input id="contactName" placeholder="Your name"><label>Your message</label><textarea id="contactMessage" rows="6" placeholder="How can we help?"></textarea><div class="tool-actions"><button class="btn primary" onclick="sendContact()">Open email →</button></div><div class="status">This opens your email app with your message prepared.</div></div></div></div>
+<div id="toast" class="toast"></div>
+<script>
+function openPanel(id){document.getElementById(id).classList.add('open');document.body.style.overflow='hidden'}
+function closePanel(id){document.getElementById(id).classList.remove('open');if(!document.querySelector('.app-panel.open'))document.body.style.overflow=''}
+function openAI(){openPanel('aiPanel');setTimeout(()=>document.getElementById('chatInput').focus(),100)}
+function openLearn(){openAI();document.getElementById('chat').innerHTML+='<div class="msg user">Teach me a difficult concept in a simple way.</div><div class="msg bot">Sure! Tell me the subject and topic — for example: "Explain Newton’s laws for JEE" or "Teach me photosynthesis."</div>'}
+function openSearch(){openPanel('searchPanel');setTimeout(()=>document.getElementById('searchInput').focus(),100)}
+function openContact(){openPanel('contactPanel')}
+function addMsg(text,type){const box=document.getElementById('chat');const el=document.createElement('div');el.className='msg '+type;el.textContent=text;box.appendChild(el);box.scrollTop=box.scrollHeight}
+function answer(q){const s=q.toLowerCase();if(/hello|hi|hey/.test(s))return 'Hello! 👋 I’m DHRUV AI. What would you like to learn, build or solve?';if(/who are you|what are you/.test(s))return 'I’m DHRUV AI, the assistant inside the DHRUV technology project.';if(/jee|physics|math|chemistry|biology|study|exam/.test(s))return 'Let’s make it simple. Break the topic into: 1) concept, 2) example, 3) formula, 4) practice question. Tell me the exact topic and I’ll explain it step by step.';if(/website|app|software|game|code|coding|javascript|html|python/.test(s))return 'Great — DHRUV can help you build it step by step. Tell me what you want to create and what device it should run on.';if(/money|earn|business|company/.test(s))return 'A good first step is to build something useful, get users, then add a sustainable revenue model such as subscriptions, services or advertising. Avoid promising income before you have users.';if(/thank/.test(s))return 'You’re welcome! 🚀';return 'I can help with that. For the best answer, give me a little more detail about what you want to do.'}
+function sendChat(){const input=document.getElementById('chatInput');const q=input.value.trim();if(!q)return;addMsg(q,'user');input.value='';setTimeout(()=>addMsg(answer(q),'bot'),250)}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.app-panel.open').forEach(x=>closePanel(x.id));if(e.key==='Enter'&&document.activeElement===document.getElementById('chatInput'))sendChat();if(e.key==='Enter'&&document.activeElement===document.getElementById('searchInput'))doSearch()});
+function doSearch(){const q=document.getElementById('searchInput').value.trim();if(!q)return;document.getElementById('searchStatus').textContent='Opening results for “'+q+'”…';window.open('https://www.google.com/search?q='+encodeURIComponent(q),'_blank','noopener')}
+function sendContact(){const n=document.getElementById('contactName').value.trim();const m=document.getElementById('contactMessage').value.trim();if(!m){showToast('Please write a message first.');return}const body=encodeURIComponent('Name: '+(n||'Not provided')+'\n\n'+m);window.location.href='mailto:dhruv8002650992@gmail.com?subject=DHRUV%20AI%20Contact&body='+body}
+function showToast(t){const x=document.getElementById('toast');x.textContent=t;x.classList.add('show');clearTimeout(window._toast);window._toast=setTimeout(()=>x.classList.remove('show'),3200)}
+</script></body></html>
